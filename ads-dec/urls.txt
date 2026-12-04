@@ -3,3 +3,9 @@ s-cognac-lounge.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/cogna
 s-boeno-set.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/boeno-sofa-set.jpg?v=1791922713 0
 s-triade-set.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/triade-sofa-set.jpg?v=1791962228 0
 s-chesterfield-lounge.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/chesterfield-lounge-set.jpg?v=1791921988 0
+s-pebble1.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/photo-1768946052273-0a2dd7f3e365.jpg?v=1791972890 0
+s-pebble2.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/photo-1768946052308-67ed22a8d7d4.jpg?v=1791972890 0
+s-pebble3.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/photo-1768946025583-e14caf0d9edd.jpg?v=1791972890 0
+s-elm-room.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/c29f4e9fa925a85029f3630f3c1362b39f8b1065_SOFTRU020BEI_UK_Trudy_2_Seater_Sofa_Oatmeal_Loop_Textured_fabric_ar3_2_LB04_PS.jpg?v=1757501421 0
+s-flores-room.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/895e36b2901cf495c9e580d3124154b7784f1057_SOFFAL014BEI_UK_Fallyn_Large_2_Seater_Sofa_Stoned_Sand_Fabric_ar3_2_LB03_LD.jpg?v=1757501440 0
+s-fezeley-room.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/cat18f_x_dandylounge_1.jpg?v=1757501608 0
