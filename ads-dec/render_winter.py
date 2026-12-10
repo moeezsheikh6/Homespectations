@@ -7,6 +7,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 HERE = os.path.dirname(os.path.abspath(__file__)); SRC = os.path.join(HERE, "src")
 FONTS, OUT = sys.argv[1], sys.argv[2]
 OFFER = os.environ.get("OFFER", "").strip()
+SHOW_PRICE = os.environ.get("SHOW_PRICE","1")=="1"
 WHITE=(255,255,255); SOFT=(225,220,212); ICE=(214,228,240); BRASS=(205,168,110)
 # slug, photo, category, name, price line, centering
 ADS = [("sofa-pebble","s-pebble2.jpg","SOFAS","Pebble Cloud Sofa","PKR 145,000",(0.5,1.0))]
@@ -48,8 +49,8 @@ def render(slug,photo,cat,name,price,cen,W=1080,H=1350):
     spaced(d,(m,H-330),cat,f("Manrope.ttf",24,700),BRASS,7)
     d.text((m,H-226),name,font=f("Cormorant.ttf",92,600),fill=WHITE,anchor="ls")
     d.line((m,H-190,m+90,H-190),fill=BRASS,width=3)
-    d.text((m,H-128),price,font=f("Manrope.ttf",38,800),fill=WHITE,anchor="ls")
-    d.text((m,H-80),"Only 20% advance, rest on delivery",font=f("Manrope.ttf",25,500),fill=SOFT,anchor="ls")
+    if SHOW_PRICE: d.text((m,H-128),price,font=f("Manrope.ttf",38,800),fill=WHITE,anchor="ls")
+    d.text((m,H-80 if SHOW_PRICE else H-128),"Only 20% advance, rest on delivery",font=f("Manrope.ttf",25,500),fill=SOFT,anchor="ls")
     bf=f("Manrope.ttf",26,700); lab="SHOP NOW"
     tw=spaced(ImageDraw.Draw(Image.new("L",(1,1))),(0,0),lab,bf,0,3); bw,bh=int(tw+64),64
     bx,by=W-m-bw,H-128-bh+14
