@@ -10,7 +10,10 @@ OFFER = os.environ.get("OFFER", "").strip()
 SHOW_PRICE = os.environ.get("SHOW_PRICE","1")=="1"
 WHITE=(255,255,255); SOFT=(225,220,212); ICE=(214,228,240); BRASS=(205,168,110)
 # slug, photo, category, name, price line, centering
-ADS = [("sofa-pebble","s-pebble2.jpg","SOFAS","Pebble Cloud Sofa","PKR 145,000",(0.5,1.0))]
+ADS = [("sofa-pebble","s-pebble2.jpg","SOFAS","Pebble Cloud Sofa","PKR 145,000",(0.5,1.0)),
+ ("1seater-allington","w-bg-allington.jpg","1 SEATER SOFAS","Allington Armchair","PKR 41,000",(0.5,0.5)),
+ ("sofa-valerie","w-bg-valerie3.jpg","SOFAS","Valerie Chesterfield","PKR 96,000",(0.5,0.5)),
+ ("sofa-collory","w-bg-collory.jpg","SOFAS","Collory Leatherite Sofa","PKR 137,500",(0.5,0.5))]
 def f(n,s,w=None):
     ft=ImageFont.truetype(os.path.join(FONTS,n),s)
     if w: ft.set_variation_by_axes([w])
