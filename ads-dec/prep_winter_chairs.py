@@ -11,7 +11,7 @@ def studio(base=(28,26,25),boost=46):
     return Image.fromarray(arr)
 def make(src,out,maxw=760,maxh=560,bottom=995,bright=1.0):
     im=Image.open(S+src).convert('RGB')
-    c=remove(im,session=s); c=c.crop(c.getbbox())
+    c=remove(im,session=s); c=c.crop(c.split()[3].point(lambda v:255 if v>90 else 0).getbbox())
     # keep alpha clean
     a=c.split()[3].point(lambda v:0 if v<20 else v); c.putalpha(a)
     sc=min(maxw/c.width,maxh/c.height); c=c.resize((int(c.width*sc),int(c.height*sc)),Image.LANCZOS)
@@ -23,6 +23,9 @@ def make(src,out,maxw=760,maxh=560,bottom=995,bright=1.0):
     bg.paste((0,0,0),(0,0),sh.filter(ImageFilter.GaussianBlur(16)))
     bg.paste(c,(x0,y0),c); bg.save(S+out,quality=95); print(out,c.size)
 
+make('w-garren1.jpg','w-bg-garren.jpg')
 make('w-wayne1.png','w-bg-wayne.jpg',maxw=880,maxh=580)
+make('w-val1-9.jpg','w-bg-valerie1.jpg')
+make('w-risinger.jpg','w-bg-risinger.jpg',bright=1.25)
 
 
