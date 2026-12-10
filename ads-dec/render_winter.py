@@ -13,6 +13,10 @@ WHITE=(255,255,255); SOFT=(225,220,212); ICE=(214,228,240); BRASS=(205,168,110)
 ADS = [("sofa-pebble","s-pebble2.jpg","SOFAS","Pebble Cloud Sofa","PKR 145,000",(0.5,1.0)),
  ("1seater-allington","w-bg-allington.jpg","1 SEATER SOFAS","Allington Armchair","PKR 41,000",(0.5,0.5)),
  ("sofa-valerie","w-bg-valerie3.jpg","SOFAS","Valerie Chesterfield","PKR 96,000",(0.5,0.5)),
+ ("1seater-garren","w-bg-garren.jpg","1 SEATER SOFAS","Garren Single Seater","PKR 36,500",(0.5,0.5)),
+ ("1seater-wayne","w-bg-wayne.jpg","1 SEATER SOFAS","Wayne Single Seater","PKR 38,500",(0.5,0.5)),
+ ("1seater-valerie","w-bg-valerie1.jpg","1 SEATER SOFAS","Valerie Single Seater","PKR 34,500",(0.5,0.5)),
+ ("1seater-risinger","w-bg-risinger.jpg","1 SEATER SOFAS","Risinger Single Seater","PKR 41,000",(0.5,0.5)),
  ("sofa-collory","w-bg-collory.jpg","SOFAS","Collory Leatherite Sofa","PKR 137,500",(0.5,0.5))]
 def f(n,s,w=None):
     ft=ImageFont.truetype(os.path.join(FONTS,n),s)
