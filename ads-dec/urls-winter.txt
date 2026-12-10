@@ -37,3 +37,7 @@ c-brown-b.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/1B.jpg?v=17
 c-seona-a.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/18A.jpg?v=1757500332 0
 c-seona-b.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/18B.jpg?v=1757500332 0
 c-neimen.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/83d5fa113558638106a3d574a3c2d8d5.jpg?v=1757501868 0
+c-blinder-a.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/11A.jpg?v=1757500340 0
+c-blinder-b.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/11B.jpg?v=1757500340 0
+c-blinder-c.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/11C.jpg?v=1757500340 0
+c-seona-c.jpg https://cdn.shopify.com/s/files/1/0707/6397/0800/files/18C.jpg?v=1757500332 0

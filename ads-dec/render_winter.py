@@ -17,6 +17,10 @@ ADS = [("sofa-pebble","s-pebble2.jpg","SOFAS","Pebble Cloud Sofa","PKR 145,000",
  ("1seater-wayne","w-bg-wayne.jpg","1 SEATER SOFAS","Wayne Single Seater","PKR 38,500",(0.5,0.5)),
  ("1seater-valerie","w-bg-valerie1.jpg","1 SEATER SOFAS","Valerie Single Seater","PKR 34,500",(0.5,0.5)),
  ("1seater-risinger","w-bg-risinger.jpg","1 SEATER SOFAS","Risinger Single Seater","PKR 41,000",(0.5,0.5)),
+ ("console-rihna","c-bg-rihna.jpg","CONSOLES","Rihna Side Console","PKR 48,500",(0.5,0.5)),
+ ("console-note","c-bg-note.jpg","CONSOLES","Note Side Console","PKR 56,500",(0.5,0.5)),
+ ("console-brown","c-bg-brown.jpg","CONSOLES","Brown Side Console","PKR 34,500",(0.5,0.5)),
+ ("console-seona","c-bg-seona.jpg","CONSOLES","Seona Side Console","PKR 61,000",(0.5,0.5)),
  ("sofa-collory","w-bg-collory.jpg","SOFAS","Collory Leatherite Sofa","PKR 137,500",(0.5,0.5))]
 def f(n,s,w=None):
     ft=ImageFont.truetype(os.path.join(FONTS,n),s)
