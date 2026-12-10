@@ -1,0 +1,28 @@
+name: Fetch shop images (winter)
+on:
+  push:
+    branches: [claude/project-thread-x626qd]
+    paths: [ads-dec/urls-winter.txt]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download images (resized to 1200px wide)
+        run: |
+          mkdir -p ads-dec/src
+          while read -r name url w; do
+            [ -z "$name" ] && continue
+            sep='?'; case "$url" in *\?*) sep='&';; esac
+            if [ "$w" = "0" ]; then u="$url"; else u="${url}${sep}width=${w:-1600}"; fi
+            curl -sSfL "$u" -o "ads-dec/src/$name" || echo "failed $name"
+          done < ads-dec/urls-winter.txt
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add ads-dec/src
+          git commit -m "Cache product photos for 11.11 ads" || exit 0
+          git push
