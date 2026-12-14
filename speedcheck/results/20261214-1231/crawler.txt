@@ -1,0 +1,59 @@
+home|facebookexternalhit/1.|200|ttfb=0.782107s|total=0.791200s|558844B|redirects=0|final=https://homespectations.pk/
+    cf-cache-status: DYNAMIC
+    server-timing: processing;dur=238, db;dur=114, render;dur=94, asn;desc="8075", edge;desc="IAD", country;desc="US", theme;desc="167233093872", pageType;desc="index", servedBy;desc="czlh", requestID;desc="ad127b09-fce5-4571-a9c9-b74add019b18-1797251509", _y;desc="487d3817-4c26-413a-b400-27c0a12c8659", _s;desc="3ad3e217-82f7-4d22-8b95-ef3fdfbf43ab", _cmp;desc="3.AMPS_USVA_f_t_dr8A56u9R1uYMJmEhY6FEg", _ye;desc="1828809109", _se;desc="1797253309", compressionLevel;desc="5", compressionTime;dur=16.781
+    cf-ray: a69d3a4e7ac8925d-IAD
+    <meta property="og:url" content="https://homespectations.pk/
+    <meta property="og:title" content="Home Furniture Online Store - Home Spectations
+home|facebookcatalog/1.0|200|ttfb=0.453689s|total=0.460132s|558844B|redirects=0|final=https://homespectations.pk/
+    cf-cache-status: DYNAMIC
+    server-timing: processing;dur=200, db;dur=128, render;dur=63, asn;desc="8075", edge;desc="IAD", country;desc="US", theme;desc="167233093872", pageType;desc="index", servedBy;desc="6wvb", requestID;desc="e4288568-5260-4400-ac4f-533188e700f1-1797251510", _y;desc="856995a6-7655-4ad5-b7a4-47a46158d652", _s;desc="582872dc-7d53-4fb6-907c-24ca37f19bc4", _cmp;desc="3.AMPS_USVA_f_t_il410vPYRF2COMZ86ktV4A", _ye;desc="1828809110", _se;desc="1797253310", compressionLevel;desc="5", compressionTime;dur=13.143
+    cf-ray: a69d3a51ce338846-IAD
+    <meta property="og:url" content="https://homespectations.pk/
+    <meta property="og:title" content="Home Furniture Online Store - Home Spectations
+home|Mozilla/5.0 (Linux; An|200|ttfb=0.490177s|total=0.500314s|558844B|redirects=0|final=https://homespectations.pk/
+    cf-cache-status: DYNAMIC
+    server-timing: processing;dur=137, db;dur=69, render;dur=53, asn;desc="8075", edge;desc="IAD", country;desc="US", theme;desc="167233093872", pageType;desc="index", servedBy;desc="6r6v", requestID;desc="bfd4f8d7-5ed6-4014-9e81-8d3897171589-1797251510", _y;desc="c123ecb9-187c-4efc-b498-c861f772672b", _s;desc="8bbd7400-9534-49e8-8cfd-6c47946a874c", _cmp;desc="3.AMPS_USVA_f_t_Po*3EcE5S6-2l8SPrApTvw", _ye;desc="1828809110", _se;desc="1797253310", compressionLevel;desc="5", compressionTime;dur=15.809
+    cf-ray: a69d3a555fde3891-IAD
+    <meta property="og:url" content="https://homespectations.pk/
+    <meta property="og:title" content="Home Furniture Online Store - Home Spectations
+collection|facebookexternalhit/1.|200|ttfb=0.452363s|total=0.459394s|846582B|redirects=0|final=https://homespectations.pk/collections/beds
+    cf-cache-status: DYNAMIC
+    server-timing: processing;dur=248, db;dur=115, render;dur=106, asn;desc="8075", edge;desc="IAD", country;desc="US", theme;desc="167233093872", pageType;desc="collection", servedBy;desc="clvz", requestID;desc="b955945c-e67b-444e-8441-807218be2a17-1797251510", _y;desc="088df3f2-d7c9-4de7-b24d-ba0075653252", _s;desc="69891b4b-84a5-40ee-bd9b-adc5b7289a41", _cmp;desc="3.AMPS_USVA_f_t_bpygexgPSReCG2Edvkej5Q", _ye;desc="1828809111", _se;desc="1797253311", compressionLevel;desc="5", compressionTime;dur=20.54
+    cf-ray: a69d3a57ba6bad87-IAD
+    <meta property="og:url" content="https://homespectations.pk/collections/beds
+    <meta property="og:title" content="Beds in Pakistan: Double, Single &amp; Storage Beds | HomeSpectations
+collection|facebookcatalog/1.0|200|ttfb=0.351408s|total=0.357394s|846582B|redirects=0|final=https://homespectations.pk/collections/beds
+    cf-cache-status: DYNAMIC
+    server-timing: processing;dur=138, db;dur=35, render;dur=60, asn;desc="8075", edge;desc="IAD", country;desc="US", theme;desc="167233093872", pageType;desc="collection", servedBy;desc="9lk8", requestID;desc="983584e2-424d-4788-ab39-95c5a46aaa5f-1797251511", _y;desc="5390f9c3-8cfd-4e63-b12b-3c15291ec495", _s;desc="e4d50af8-3ea0-4b35-bdd4-613c92f7ceef", _cmp;desc="3.AMPS_USVA_f_t_OxMCQYvwRS-nr-aWrbgvjg", _ye;desc="1828809111", _se;desc="1797253311", compressionLevel;desc="5", compressionTime;dur=25.071
+    cf-ray: a69d3a5ac872e639-IAD
+    <meta property="og:url" content="https://homespectations.pk/collections/beds
+    <meta property="og:title" content="Beds in Pakistan: Double, Single &amp; Storage Beds | HomeSpectations
+collection|Mozilla/5.0 (Linux; An|200|ttfb=0.371441s|total=0.381166s|846582B|redirects=0|final=https://homespectations.pk/collections/beds
+    cf-cache-status: DYNAMIC
+    server-timing: processing;dur=137, db;dur=66, render;dur=49, asn;desc="8075", edge;desc="IAD", country;desc="US", theme;desc="167233093872", pageType;desc="collection", servedBy;desc="xl7x", requestID;desc="bc877a88-0c32-414f-a302-0853f4974552-1797251511", _y;desc="dd93183b-e7b9-4c15-a127-2e774d2865af", _s;desc="5fe0db4d-2f2c-4264-8c49-04d4edd95bf7", _cmp;desc="3.AMPS_USVA_f_t_8*jxW-0WSUOOG0qpH5P-8A", _ye;desc="1828809112", _se;desc="1797253312", compressionLevel;desc="5", compressionTime;dur=17.658
+    cf-ray: a69d3a5d3a3e1bd6-IAD
+    <meta property="og:url" content="https://homespectations.pk/collections/beds
+    <meta property="og:title" content="Beds in Pakistan: Double, Single &amp; Storage Beds | HomeSpectations
+product|facebookexternalhit/1.|200|ttfb=0.371449s|total=0.377180s|513159B|redirects=0|final=https://homespectations.pk/products/inara-double-bed
+    cf-cache-status: DYNAMIC
+    server-timing: processing;dur=134, db;dur=47, render;dur=47, asn;desc="8075", edge;desc="IAD", country;desc="US", theme;desc="167233093872", pageType;desc="product", servedBy;desc="n6n9", requestID;desc="1f2ed2f4-9ade-42be-8232-575a2b6262ee-1797251512", _y;desc="66617ff7-af75-43da-91c9-9aabf44370dd", _s;desc="f4644d01-b643-4fae-bec9-2ce7e181e917", _cmp;desc="3.AMPS_USVA_f_t_JF98ncWvSDuOfqdB7fCcCg", _ye;desc="1828809112", _se;desc="1797253312", compressionLevel;desc="5", compressionTime;dur=14.533
+    cf-ray: a69d3a5fcdb48b02-IAD
+    <meta property="og:url" content="https://homespectations.pk/products/inara-double-bed
+    <meta property="og:title" content="Cobb Double Bed
+    <meta property="og:image" content="http://homespectations.pk/cdn/shop/files/Cob_eb930fe2-65a3-4c86-8f39-94fd00fd8f78.png?v=1757500789
+product|facebookcatalog/1.0|200|ttfb=0.656012s|total=0.663836s|511815B|redirects=0|final=https://homespectations.pk/products/inara-double-bed
+    cf-cache-status: DYNAMIC
+    server-timing: processing;dur=113, db;dur=54, render;dur=32, asn;desc="8075", edge;desc="IAD", country;desc="US", theme;desc="167233093872", pageType;desc="product", servedBy;desc="hrzc", requestID;desc="58333a3f-75f4-4247-8609-fdbaa6f20cb5-1797251512", _y;desc="68afa4bb-4010-4002-a126-8da960466445", _s;desc="7085aab6-5af1-402f-bd85-133cf244eff7", _cmp;desc="3.AMPS_USVA_f_t_qtaj-UOASFifkBsZMb06xQ", _ye;desc="1828809112", _se;desc="1797253312", compressionLevel;desc="5", compressionTime;dur=12.205
+    cf-ray: a69d3a624b5f15cd-IAD
+    <meta property="og:url" content="https://homespectations.pk/products/inara-double-bed
+    <meta property="og:title" content="Cobb Double Bed
+    <meta property="og:image" content="http://homespectations.pk/cdn/shop/files/Cob_eb930fe2-65a3-4c86-8f39-94fd00fd8f78.png?v=1757500789
+product|Mozilla/5.0 (Linux; An|200|ttfb=0.145000s|total=0.300777s|511815B|redirects=0|final=https://homespectations.pk/products/inara-double-bed
+    cf-cache-status: DYNAMIC
+    server-timing: processing;dur=107, db;dur=42, render;dur=32, asn;desc="8075", edge;desc="IAD", country;desc="US", theme;desc="167233093872", pageType;desc="product", servedBy;desc="mgg4", requestID;desc="9811de7c-f469-4d1a-870c-15c5ccbe58b0-1797251513", _y;desc="9f6edb86-480b-478b-8951-cfb70a8e7656", _s;desc="5dac22bd-5750-42e7-9ba3-9e24bbf8de87", _cmp;desc="3.AMPS_USVA_f_t_4klSpxXMR6qyaVlrkzgx7g", _ye;desc="1828809113", _se;desc="1797253313", compressionLevel;desc="5", compressionTime;dur=13.876, earlyhints
+    cf-ray: a69d3a66392ed4c1-IAD
+    <meta property="og:url" content="https://homespectations.pk/products/inara-double-bed
+    <meta property="og:title" content="Cobb Double Bed
+    <meta property="og:image" content="http://homespectations.pk/cdn/shop/files/Cob_eb930fe2-65a3-4c86-8f39-94fd00fd8f78.png?v=1757500789
+== burst: 40 product URLs as facebookexternalhit, 4 in parallel ==
+     40 200

@@ -1,0 +1,127 @@
+{
+ "url": "https://homespectations.pk/collections/beds",
+ "score": 63,
+ "FCP": 2837,
+ "LCP": 3689,
+ "TBT": 965,
+ "CLS": "0.001",
+ "SI": 3168,
+ "TTFB": 11,
+ "totalKB": 2549,
+ "requests": 358,
+ "domSize": 3866,
+ "lcpElement": [
+  "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-P\",\"path\":\"1,HTML,1,BODY,0,DIV,10,MAIN,1,DIV,3,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,DIV,1,DIV,0,P\",\"selector\":\"div.articleLookbook-block > div.articleLookbook-item > div.articleLookbook-des > p\",\"boundingRect\":{\"top\":446,\"bottom\":556,\"left\":10,\"right\":402,\"width\":392,\"height\":11",
+  "{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":614.099,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Render Delay\",\"timing\":3075,\"percent\":\"83%\"}]}"
+ ],
+ "mainThreadBreakdown": [
+  "Script Evaluation: 3398ms",
+  "Other: 2642ms",
+  "Style & Layout: 1172ms",
+  "Script Parsing & Compilation: 344ms",
+  "Parse HTML & CSS: 308ms",
+  "Rendering: 278ms",
+  "Garbage Collection: 16ms"
+ ],
+ "thirdParties": [
+  "Facebook: 212KB, main-thread 1120ms, blocking 573ms",
+  "Google Tag Manager: 158KB, main-thread 313ms, blocking 255ms",
+  "Shopify: 158KB, main-thread 173ms, blocking 1ms",
+  "shop.app: 0KB, main-thread 0ms, blocking 0ms",
+  "sibautomation.com: 5KB, main-thread 18ms, blocking 0ms",
+  "brevo.com: 2KB, main-thread 7ms, blocking 0ms",
+  "merchant-center-analytics.goog: 1KB, main-thread 0ms, blocking 0ms"
+ ],
+ "renderBlocking": [
+  "https://homespectations.pk/cdn/shop/t/8/assets/vendor.js?v=37601539231953232631792663237 46KB 900ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/global.js?v=114736308824452723061792663204 8KB 314ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/lazysizes.min.js?v=122719776364282065531792663220 4KB 314ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/component-predictive-search.css?v=110628222596022886011792663181 4KB 614ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/component-loading-banner.css?v=54989585009056051491792663174 4KB 614ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/component-loading-overlay.css?v=23413779889692260311792663174 2KB 464ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/component-card-02.css?v=149569541520816267171792663153 3KB 464ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/animated.css?v=91884483947907798981792663143 2KB 464ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/component-quick-cart.css?v=63370866881490003141792663187 4KB 614ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/component-card.css?v=118585521889467791381792663156 9KB 914ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/component-menu-mobile.css?v=179724455451347931991792663177 4KB 614ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/component-header-advanced.css?v=125958552660211962591792663168 3KB 614ms",
+  "https://cdn.shopify.com/extensions/01a25cfc-a4e4-7b75-8557-79b740561b08/whatflow-131/assets/whatsapp_chat_button.css 3KB 921ms"
+ ],
+ "bootupTime": [
+  "https://homespectations.pk/collections/beds: total 2061ms script 173ms",
+  "Unattributable: total 1499ms script 153ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/lazysizes.min.js?v=122719776364282065531792663220: total 1060ms script 417ms",
+  "https://homespectations.pk/cdn/wpm/b1b817b58w23c01da5p32c70472mbc3c83ddm.js: total 864ms script 632ms",
+  "https://connect.facebook.net/en_US/fbevents.js: total 854ms script 682ms",
+  "https://www.googletagmanager.com/gtag/js?id=GT-NGMV5Q9V: total 313ms script 261ms",
+  "https://connect.facebook.net/signals/config/335675412699747?v=2.9.447&r=stable&domain=homespectations.pk&im=1&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoAAQSA: total 265ms script 205ms",
+  "https://homespectations.pk/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js: total 152ms script 148ms",
+  "https://homespectations.pk/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.17.1.min.js: total 119ms script 97ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/predictive-search.js?v=16579742612086828001792663223: total 80ms script 6ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/vendor.js?v=37601539231953232631792663237: total 70ms script 48ms",
+  "https://homespectations.pk/web-pixels@1b817b58w23c01da5p32c70472mbc3c83dd/app/web-pixel-2899280112@a3321ca85cf5aaf6b57585fcd8d67b3a~2/pixel.modern.js: total 64ms script 51ms",
+  "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_ByoCu61X.esm.js: total 54ms script 49ms"
+ ],
+ "unusedJS": [
+  "https://www.googletagmanager.com/gtag/js?id=GT-NGMV5Q9V: 71KB unused of 158KB",
+  "https://connect.facebook.net/signals/config/335675412699747?v=2.9.447&r=stable&domain=homespectations.pk&im=1&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoAAQSA: 42KB unused of 111KB",
+  "https://cdn.shopify.com/extensions/01a264ec-e328-76b9-9a79-328fe86984d3/pushowl-368/assets/pushowl-shopify-main.js: 39KB unused of 59KB",
+  "https://homespectations.pk/cdn/wpm/b1b817b58w23c01da5p32c70472mbc3c83ddm.js: 37KB unused of 89KB",
+  "https://connect.facebook.net/en_US/fbevents.js: 33KB unused of 100KB",
+  "https://homespectations.pk/cdn/shop/t/8/assets/vendor.js?v=37601539231953232631792663237: 29KB unused of 45KB",
+  "https://homespectations.pk/cdn/shop/t/8/assets/theme.js?v=126057784597542133141792663234: 27KB unused of 32KB"
+ ],
+ "unusedCSS": [
+  "https://homespectations.pk/cdn/shop/t/8/assets/base.css?v=158851784076757112611792663145: 17KB unused of 20KB"
+ ],
+ "images": [
+  "uses-responsive-images: 237KB",
+  "offscreen-images: 37KB",
+  "modern-image-formats: 0KB",
+  "uses-optimized-images: 0KB"
+ ],
+ "imageItems": [
+  "https://homespectations.pk/cdn/shop/files/Blue_1082d865-963c-4835-b042-f983689df22e_800x.jpg?v=1757501392 93KB waste 78KB",
+  "https://homespectations.pk/cdn/shop/files/Gray_b438ad1d-e393-4184-be90-fd806595b15f_800x.jpg?v=1757501388 65KB waste 54KB",
+  "https://cdn.shopify.com/s/files/1/0886/6375/2980/files/logo_e7f04a90-2efe-48e5-b6b3-662a31d4aa71.png?v=1744355644 35KB waste 35KB",
+  "https://homespectations.pk/cdn/shop/files/Green_61a16e5f-4e5f-46cb-9901-28414a594705_800x.jpg?v=1757501391 34KB waste 28KB",
+  "https://homespectations.pk/cdn/shop/files/LightBlue_fbecb3c4-dd51-4d5d-a276-e8dcdabd817f_800x.jpg?v=1757501394 30KB waste 25KB",
+  "https://homespectations.pk/cdn/shop/files/Espresso_6bfac2f5-a1c8-4f46-a2d8-adf4b8d3651f_800x.jpg?v=1757501389 19KB waste 16KB"
+ ],
+ "offscreen": [
+  "https://cdn.shopify.com/s/files/1/0886/6375/2980/files/logo_e7f04a90-2efe-48e5-b6b3-662a31d4aa71.png?v=1744355644 35KB",
+  "https://homespectations.pk/cdn/shop/files/homespectations-logo-new.png?v=1734980785&width=300 2KB"
+ ],
+ "biggest": [
+  "385KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.DRI3Szy8.js",
+  "158KB Script https://www.googletagmanager.com/gtag/js?id=GT-NGMV5Q9V",
+  "112KB Script https://connect.facebook.net/signals/config/335675412699747?v=2.9.447&r=stable&domain=homespectations.pk&im=1&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e63",
+  "104KB Document https://homespectations.pk/collections/beds",
+  "100KB Script https://connect.facebook.net/en_US/fbevents.js",
+  "94KB Image https://homespectations.pk/cdn/shop/files/Blue_1082d865-963c-4835-b042-f983689df22e_800x.jpg?v=1757501392",
+  "90KB Script https://homespectations.pk/cdn/wpm/b1b817b58w23c01da5p32c70472mbc3c83ddm.js",
+  "66KB Image https://homespectations.pk/cdn/shop/files/Gray_b438ad1d-e393-4184-be90-fd806595b15f_800x.jpg?v=1757501388",
+  "59KB Script https://cdn.shopify.com/extensions/01a264ec-e328-76b9-9a79-328fe86984d3/pushowl-368/assets/pushowl-shopify-main.js",
+  "46KB Script https://homespectations.pk/cdn/shop/t/8/assets/vendor.js?v=37601539231953232631792663237",
+  "41KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/55432860.BiK4faLm.js",
+  "40KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/7061a6e6.B1JDV59F.js",
+  "37KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/630ba094.CpW_fvQn.js",
+  "36KB Script https://homespectations.pk/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.17.1.min.js",
+  "35KB Image https://cdn.shopify.com/s/files/1/0886/6375/2980/files/logo_e7f04a90-2efe-48e5-b6b3-662a31d4aa71.png?v=1744355644",
+  "35KB Image https://homespectations.pk/cdn/shop/files/Green_61a16e5f-4e5f-46cb-9901-28414a594705_800x.jpg?v=1757501391",
+  "33KB Script https://homespectations.pk/cdn/shop/t/8/assets/theme.js?v=126057784597542133141792663234",
+  "31KB Script https://homespectations.pk/cdn/shopifycloud/storefront/assets/storefront/webmcp-34d02a1d.js",
+  "31KB Document https://homespectations.pk/web-pixels@1b817b58w23c01da5p32c70472mbc3c83dd/custom/web-pixel-shopify-custom-pixel@0541/sandbox/modern/collections/beds",
+  "31KB Image https://homespectations.pk/cdn/shop/files/LightBlue_fbecb3c4-dd51-4d5d-a276-e8dcdabd817f_800x.jpg?v=1757501394",
+  "30KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54.C8FVECA-.js",
+  "30KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968.Ba38qVhP.js",
+  "27KB Other https://homespectations.pk/web-pixels/strict/app/web-pixel-2697920752@6941c017c6a23e005e3f2ed91b90b1d5.js",
+  "27KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/8896652d.d2xCRvQ1.js",
+  "23KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/586c71dd.CdpCGEiJ.js"
+ ],
+ "fonts": [],
+ "lcpPhases": [
+  "{\"type\":\"table\",\"headings\":[{\"key\":\"label\",\"valueType\":\"text\",\"label\":\"Subpart\"},{\"key\":\"duration\",\"valueType\":\"ms\",\"label\":\"Duration\"}],\"items\":[{\"subpart\":\"timeToFirstByte\",\"label\":\"Time to first byte\",\"duration\":31.579},{\"subpart\":\"elementRenderDelay\",\"label\":\"Element render delay\",\"duration\":502.397}]}",
+  "{\"type\":\"node\",\"lhId\":\"page-0-P\",\"path\":\"1,HTML,1,BODY,0,DIV,10,MAIN,1,DIV,3,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,DIV,1,DIV,0,P\",\"selector\":\"div.articleLookbook-block > div.articleLookbook-item > div.articleLookbook-des > p\",\"boundingRect\":{\"top\":446,\"bottom\":556,\"left\":10,\"right\":402,\"width\":392,\"height\":110},\"snippet\":\"<p>\",\"nodeLabel\":\"Double, single, upholstered, wooden and storage beds, plus complete wedding bed…\"}"
+ ]
+}

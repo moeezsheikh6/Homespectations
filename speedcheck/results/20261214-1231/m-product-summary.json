@@ -1,0 +1,113 @@
+{
+ "url": "https://homespectations.pk/products/inara-double-bed",
+ "score": 54,
+ "FCP": 2685,
+ "LCP": 4779,
+ "TBT": 1215,
+ "CLS": "0.001",
+ "SI": 3341,
+ "TTFB": 7,
+ "totalKB": 2423,
+ "requests": 346,
+ "domSize": 3168,
+ "lcpElement": [
+  "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,0,DIV,10,MAIN,0,DIV,12,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,IMG\",\"selector\":\"div.productView-image > div.productView-img-container > div.media > img#product-featured-image-39680003703024\",\"boundingRect\":{",
+  "{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":615.71,\"percent\":\"13%\"},{\"phase\":\"Load Delay\",\"timing\":1826.5334659889404,\"percent\":\"38%\"},{\"phase\":\"Load Time\",\"timing\":739.3312217784801,\"percent\":\"15%\"},{\"phase\":\"Render Delay\""
+ ],
+ "mainThreadBreakdown": [
+  "Script Evaluation: 4091ms",
+  "Other: 3656ms",
+  "Style & Layout: 3000ms",
+  "Rendering: 1254ms",
+  "Script Parsing & Compilation: 322ms",
+  "Parse HTML & CSS: 286ms",
+  "Garbage Collection: 110ms"
+ ],
+ "thirdParties": [
+  "Facebook: 212KB, main-thread 831ms, blocking 448ms",
+  "Google Tag Manager: 158KB, main-thread 174ms, blocking 108ms",
+  "Shopify: 334KB, main-thread 891ms, blocking 60ms",
+  "sibautomation.com: 5KB, main-thread 22ms, blocking 0ms",
+  "brevo.com: 3KB, main-thread 7ms, blocking 0ms",
+  "Judge.me: 2KB, main-thread 0ms, blocking 0ms",
+  "merchant-center-analytics.goog: 1KB, main-thread 0ms, blocking 0ms",
+  "shop.app: 0KB, main-thread 0ms, blocking 0ms"
+ ],
+ "renderBlocking": [
+  "https://cdn.shopify.com/extensions/01a25cfc-a4e4-7b75-8557-79b740561b08/whatflow-131/assets/whatsapp_chat_button.css 3KB 761ms",
+  "https://cdn.shopify.com/extensions/01a25cfc-a4e4-7b75-8557-79b740561b08/whatflow-131/assets/whatsapp_product_button.css 1KB 150ms"
+ ],
+ "bootupTime": [
+  "https://homespectations.pk/products/inara-double-bed: total 5554ms script 466ms",
+  "Unattributable: total 1721ms script 98ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/lazysizes.min.js?v=122719776364282065531792663220: total 1126ms script 339ms",
+  "https://homespectations.pk/cdn/wpm/b1b817b58w23c01da5p32c70472mbc3c83ddm.js: total 838ms script 584ms",
+  "https://cdn.shopify.com/extensions/01a2658e-af45-7c63-9a26-d431ef752e73/judgeme-901/assets/loader.js: total 725ms script 588ms",
+  "https://connect.facebook.net/en_US/fbevents.js: total 567ms script 399ms",
+  "https://homespectations.pk/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js: total 366ms script 337ms",
+  "https://connect.facebook.net/signals/config/335675412699747?v=2.9.447&r=stable&domain=homespectations.pk&im=1&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoAAQSA: total 263ms script 215ms",
+  "https://www.googletagmanager.com/gtag/js?id=GT-NGMV5Q9V: total 174ms script 132ms",
+  "https://homespectations.pk/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js: total 167ms script 162ms",
+  "https://homespectations.pk/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.17.1.min.js: total 146ms script 101ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/halo-recently-viewed.js?v=141980547724821402301792663211: total 126ms script 64ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/vendor.js?v=37601539231953232631792663237: total 103ms script 72ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/predictive-search.js?v=16579742612086828001792663223: total 88ms script 6ms"
+ ],
+ "unusedJS": [
+  "https://www.googletagmanager.com/gtag/js?id=GT-NGMV5Q9V: 71KB unused of 158KB",
+  "https://homespectations.pk/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js: 51KB unused of 91KB",
+  "https://connect.facebook.net/signals/config/335675412699747?v=2.9.447&r=stable&domain=homespectations.pk&im=1&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoAAQSA: 42KB unused of 111KB",
+  "https://homespectations.pk/cdn/wpm/b1b817b58w23c01da5p32c70472mbc3c83ddm.js: 35KB unused of 89KB",
+  "https://cdn.shopify.com/extensions/01a264ec-e328-76b9-9a79-328fe86984d3/pushowl-368/assets/pushowl-shopify-main.js: 35KB unused of 59KB",
+  "https://connect.facebook.net/en_US/fbevents.js: 33KB unused of 100KB",
+  "https://homespectations.pk/cdn/shop/t/8/assets/theme.js?v=126057784597542133141792663234: 26KB unused of 32KB"
+ ],
+ "unusedCSS": [
+  "https://cdn.shopify.com/extensions/01a2658e-af45-7c63-9a26-d431ef752e73/judgeme-901/assets/widget_v3_base.css: 11KB unused of 11KB"
+ ],
+ "images": [
+  "uses-responsive-images: 35KB",
+  "offscreen-images: 37KB",
+  "modern-image-formats: 0KB",
+  "uses-optimized-images: 0KB"
+ ],
+ "imageItems": [
+  "https://cdn.shopify.com/s/files/1/0886/6375/2980/files/logo_e7f04a90-2efe-48e5-b6b3-662a31d4aa71.png?v=1744355644 35KB waste 35KB"
+ ],
+ "offscreen": [
+  "https://cdn.shopify.com/s/files/1/0886/6375/2980/files/logo_e7f04a90-2efe-48e5-b6b3-662a31d4aa71.png?v=1744355644 35KB",
+  "https://homespectations.pk/cdn/shop/files/homespectations-logo-new.png?v=1734980785&width=300 2KB"
+ ],
+ "biggest": [
+  "385KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.DRI3Szy8.js",
+  "158KB Script https://www.googletagmanager.com/gtag/js?id=GT-NGMV5Q9V",
+  "112KB Script https://connect.facebook.net/signals/config/335675412699747?v=2.9.447&r=stable&domain=homespectations.pk&im=1&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e63",
+  "100KB Script https://connect.facebook.net/en_US/fbevents.js",
+  "92KB Script https://homespectations.pk/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js",
+  "91KB Document https://homespectations.pk/products/inara-double-bed",
+  "90KB Script https://homespectations.pk/cdn/wpm/b1b817b58w23c01da5p32c70472mbc3c83ddm.js",
+  "59KB Script https://cdn.shopify.com/extensions/01a264ec-e328-76b9-9a79-328fe86984d3/pushowl-368/assets/pushowl-shopify-main.js",
+  "45KB Image https://homespectations.pk/cdn/shop/files/4aaa_6e037118-b235-4dd9-be8b-0de0080b27fd.jpg?v=1757500789",
+  "45KB XHR https://cdn.shopify.com/extensions/01a2658e-af45-7c63-9a26-d431ef752e73/judgeme-901/assets/widget_base.js",
+  "41KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/55432860.BiK4faLm.js",
+  "40KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/7061a6e6.B1JDV59F.js",
+  "37KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/630ba094.CpW_fvQn.js",
+  "36KB Script https://homespectations.pk/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.17.1.min.js",
+  "35KB Image https://cdn.shopify.com/s/files/1/0886/6375/2980/files/logo_e7f04a90-2efe-48e5-b6b3-662a31d4aa71.png?v=1744355644",
+  "33KB Script https://homespectations.pk/cdn/shop/t/8/assets/theme.js?v=126057784597542133141792663234",
+  "31KB Script https://homespectations.pk/cdn/shopifycloud/storefront/assets/storefront/webmcp-34d02a1d.js",
+  "31KB Document https://homespectations.pk/web-pixels@1b817b58w23c01da5p32c70472mbc3c83dd/custom/web-pixel-shopify-custom-pixel@0541/sandbox/modern/products/inara-double-bed",
+  "30KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54.C8FVECA-.js",
+  "30KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968.Ba38qVhP.js",
+  "27KB Other https://cdn.shopify.com/extensions/01a2658e-af45-7c63-9a26-d431ef752e73/judgeme-901/assets/widget_write_review_modal.js",
+  "27KB Other https://cdn.shopify.com/extensions/01a2658e-af45-7c63-9a26-d431ef752e73/judgeme-901/assets/widget_form.js",
+  "27KB Other https://homespectations.pk/web-pixels/strict/app/web-pixel-2697920752@6941c017c6a23e005e3f2ed91b90b1d5.js",
+  "27KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/8896652d.d2xCRvQ1.js",
+  "23KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/586c71dd.CdpCGEiJ.js"
+ ],
+ "fonts": [],
+ "lcpPhases": [
+  "{\"type\":\"table\",\"headings\":[{\"key\":\"label\",\"valueType\":\"text\",\"label\":\"Subpart\"},{\"key\":\"duration\",\"valueType\":\"ms\",\"label\":\"Duration\"}],\"items\":[{\"subpart\":\"timeToFirstByte\",\"label\":\"Time to first byte\",\"duration\":27.929},{\"subpart\":\"resourceLoadDelay\",\"label\":\"Resource load delay\",\"duration\":160.709},{\"subpart\":\"resourceLoadDuration\",\"label\":\"Resource load duration\",\"duration\":187.76},{\"subpart\":\"elementRenderDelay\",\"label\":\"Element render delay\",\"duration\":188.95}]}",
+  "{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,0,DIV,10,MAIN,0,DIV,12,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,IMG\",\"selector\":\"div.productView-image > div.productView-img-container > div.media > img#product-featured-image-39680003703024\",\"boundingRect\":{\"top\":217,\"bottom\":511,\"left\":10,\"right\":402,\"width\":392,\"height\":294},\"snippet\":\"<img id=\\\"product-featured-image-39680003703024\\\" srcset=\\\"//homespectations.pk/cdn/shop/files/Cob_eb930fe2-65a3-4c86-8f39-94fd00fd8f…\\\" src=\\\"//homespectations.pk/cdn/shop/files/Cob_eb930fe2-65a3-4c86-8f39-94fd00fd8"
+ ]
+}

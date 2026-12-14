@@ -1,0 +1,112 @@
+{
+ "url": "https://homespectations.pk/",
+ "score": 99,
+ "FCP": 584,
+ "LCP": 835,
+ "TBT": 42,
+ "CLS": "0.005",
+ "SI": 911,
+ "TTFB": 7,
+ "totalKB": 2447,
+ "requests": 288,
+ "domSize": 3040,
+ "lcpElement": [
+  "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,0,DIV,11,MAIN,0,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,DIV,1,DIV,0,A,0,IMG\",\"selector\":\"div.images-contain > div.adaptive_height > a.slide-image > img\",\"boundingRect\":{\"top\":222,\"bottom\":733,\"left\":0,\"right\":1335,\"width\":1335,\"height\":511},\"snippet\":\"<im",
+  "{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":175.268,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":292.879156016936,\"percent\":\"35%\"},{\"phase\":\"Load Time\",\"timing\":101.01731864712582,\"percent\":\"12%\"},{\"phase\":\"Render Delay\""
+ ],
+ "mainThreadBreakdown": [
+  "Script Evaluation: 717ms",
+  "Other: 593ms",
+  "Style & Layout: 372ms",
+  "Rendering: 149ms",
+  "Script Parsing & Compilation: 76ms",
+  "Parse HTML & CSS: 52ms",
+  "Garbage Collection: 3ms"
+ ],
+ "thirdParties": [
+  "Facebook: 212KB, main-thread 122ms, blocking 16ms",
+  "Shopify: 287KB, main-thread 208ms, blocking 0ms",
+  "shop.app: 0KB, main-thread 0ms, blocking 0ms",
+  "Google Tag Manager: 158KB, main-thread 39ms, blocking 0ms",
+  "sibautomation.com: 5KB, main-thread 3ms, blocking 0ms",
+  "brevo.com: 2KB, main-thread 1ms, blocking 0ms",
+  "merchant-center-analytics.goog: 1KB, main-thread 0ms, blocking 0ms",
+  "Judge.me: 0KB, main-thread 0ms, blocking 0ms"
+ ],
+ "renderBlocking": [
+  "https://homespectations.pk/cdn/shop/t/8/assets/component-menu-mobile.css?v=179724455451347931991792663177 4KB 80ms",
+  "https://cdn.shopify.com/extensions/01a25cfc-a4e4-7b75-8557-79b740561b08/whatflow-131/assets/whatsapp_chat_button.css 3KB 208ms"
+ ],
+ "bootupTime": [
+  "https://homespectations.pk/: total 697ms script 43ms",
+  "Unattributable: total 279ms script 19ms",
+  "https://homespectations.pk/cdn/shop/t/8/assets/lazysizes.min.js?v=122719776364282065531792663220: total 236ms script 72ms",
+  "https://cdn.shopify.com/extensions/01a2658e-af45-7c63-9a26-d431ef752e73/judgeme-901/assets/loader.js: total 159ms script 140ms",
+  "https://homespectations.pk/cdn/wpm/b1b817b58w23c01da5p32c70472mbc3c83ddm.js: total 140ms script 94ms",
+  "https://connect.facebook.net/signals/config/335675412699747?v=2.9.447&r=stable&domain=homespectations.pk&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoAAQSA: total 67ms script 55ms",
+  "https://connect.facebook.net/en_US/fbevents.js: total 56ms script 44ms"
+ ],
+ "unusedJS": [
+  "https://www.googletagmanager.com/gtag/js?id=GT-NGMV5Q9V: 71KB unused of 158KB",
+  "https://connect.facebook.net/signals/config/335675412699747?v=2.9.447&r=stable&domain=homespectations.pk&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a58139dbb8d8fe0ff&ex_mb=________________________________4AAAgAAAOQAAGAIAAHAAAAAAAAeAAoAAQSA: 44KB unused of 111KB",
+  "https://homespectations.pk/cdn/wpm/b1b817b58w23c01da5p32c70472mbc3c83ddm.js: 40KB unused of 89KB",
+  "https://cdn.shopify.com/extensions/01a264ec-e328-76b9-9a79-328fe86984d3/pushowl-368/assets/pushowl-shopify-main.js: 37KB unused of 59KB",
+  "https://connect.facebook.net/en_US/fbevents.js: 34KB unused of 100KB",
+  "https://homespectations.pk/cdn/shop/t/8/assets/theme.js?v=126057784597542133141792663234: 29KB unused of 32KB"
+ ],
+ "unusedCSS": [
+  "https://cdn.shopify.com/extensions/01a2658e-af45-7c63-9a26-d431ef752e73/judgeme-901/assets/widget_v3_base.css: 10KB unused of 11KB"
+ ],
+ "images": [
+  "uses-responsive-images: 192KB",
+  "offscreen-images: 146KB",
+  "modern-image-formats: 0KB",
+  "uses-optimized-images: 0KB"
+ ],
+ "imageItems": [
+  "https://homespectations.pk/cdn/shop/files/Sofa_CumBeds_720x.jpg?v=1739047759 46KB waste 37KB",
+  "https://cdn.shopify.com/s/files/1/0886/6375/2980/files/logo_e7f04a90-2efe-48e5-b6b3-662a31d4aa71.png?v=1744355644 35KB waste 35KB",
+  "https://homespectations.pk/cdn/shop/files/Couch_534x.webp?v=1735234793 44KB waste 28KB",
+  "https://homespectations.pk/cdn/shop/files/TV_Console_534x.jpg?v=1739047621 40KB waste 25KB",
+  "https://homespectations.pk/cdn/shop/files/Bed_534x.webp?v=1735234792 31KB waste 20KB",
+  "https://homespectations.pk/cdn/shop/files/Chairs_534x.webp?v=1735234792 27KB waste 18KB",
+  "https://homespectations.pk/cdn/shop/files/Side_Tables_534x.webp?v=1735234792 27KB waste 17KB",
+  "https://homespectations.pk/cdn/shop/files/Cabinets_534x.webp?v=1735234792 19KB waste 12KB"
+ ],
+ "offscreen": [
+  "https://homespectations.pk/cdn/shop/files/hs-hero-mobile-wide.jpg?v=1792611332&width=1100 111KB",
+  "https://cdn.shopify.com/s/files/1/0886/6375/2980/files/logo_e7f04a90-2efe-48e5-b6b3-662a31d4aa71.png?v=1744355644 35KB"
+ ],
+ "biggest": [
+  "385KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.DRI3Szy8.js",
+  "158KB Script https://www.googletagmanager.com/gtag/js?id=GT-NGMV5Q9V",
+  "112KB Image https://homespectations.pk/cdn/shop/files/hs-hero-mobile-wide.jpg?v=1792611332&width=1100",
+  "112KB Script https://connect.facebook.net/signals/config/335675412699747?v=2.9.447&r=stable&domain=homespectations.pk&hme=d6c5a4e4680060267c61deaa4a2a9b115029cdb5fe4e639a581",
+  "100KB Script https://connect.facebook.net/en_US/fbevents.js",
+  "90KB Document https://homespectations.pk/",
+  "90KB Script https://homespectations.pk/cdn/wpm/b1b817b58w23c01da5p32c70472mbc3c83ddm.js",
+  "59KB Script https://cdn.shopify.com/extensions/01a264ec-e328-76b9-9a79-328fe86984d3/pushowl-368/assets/pushowl-shopify-main.js",
+  "47KB Image https://homespectations.pk/cdn/shop/files/Sofa_CumBeds_720x.jpg?v=1739047759",
+  "45KB XHR https://cdn.shopify.com/extensions/01a2658e-af45-7c63-9a26-d431ef752e73/judgeme-901/assets/widget_base.js",
+  "44KB Image https://homespectations.pk/cdn/shop/files/Couch_534x.webp?v=1735234793",
+  "41KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/55432860.BiK4faLm.js",
+  "40KB Image https://homespectations.pk/cdn/shop/files/TV_Console_534x.jpg?v=1739047621",
+  "37KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/630ba094.CpW_fvQn.js",
+  "36KB Script https://homespectations.pk/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.17.1.min.js",
+  "35KB Image https://cdn.shopify.com/s/files/1/0886/6375/2980/files/logo_e7f04a90-2efe-48e5-b6b3-662a31d4aa71.png?v=1744355644",
+  "34KB Image https://homespectations.pk/cdn/shop/files/hs-hero-desktop.jpg?v=1792610945&width=1370",
+  "33KB Script https://homespectations.pk/cdn/shop/t/8/assets/theme.js?v=126057784597542133141792663234",
+  "32KB Image https://homespectations.pk/cdn/shop/files/Bed_534x.webp?v=1735234792",
+  "31KB Script https://homespectations.pk/cdn/shopifycloud/storefront/assets/storefront/webmcp-34d02a1d.js",
+  "31KB Document https://homespectations.pk/web-pixels@1b817b58w23c01da5p32c70472mbc3c83dd/custom/web-pixel-shopify-custom-pixel@0541/sandbox/modern/",
+  "30KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54.C8FVECA-.js",
+  "30KB Other https://homespectations.pk/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968.Ba38qVhP.js",
+  "28KB Image https://homespectations.pk/cdn/shop/files/Chairs_534x.webp?v=1735234792",
+  "27KB Image https://homespectations.pk/cdn/shop/files/Side_Tables_534x.webp?v=1735234792"
+ ],
+ "fonts": [],
+ "lcpPhases": [
+  "{\"type\":\"table\",\"headings\":[{\"key\":\"label\",\"valueType\":\"text\",\"label\":\"Subpart\"},{\"key\":\"duration\",\"valueType\":\"ms\",\"label\":\"Duration\"}],\"items\":[{\"subpart\":\"timeToFirstByte\",\"label\":\"Time to first byte\",\"duration\":27.387},{\"subpart\":\"resourceLoadDelay\",\"label\":\"Resource load delay\",\"duration\":179.095},{\"subpart\":\"resourceLoadDuration\",\"label\":\"Resource load duration\",\"duration\":109.9530000000298},{\"subpart\":\"elementRenderDelay\",\"label\":\"Element render delay\",\"duration\":147.9439999999702}]}",
+  "{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,0,DIV,11,MAIN,0,DIV,0,DIV,0,DIV,0,DIV,0,DIV,0,DIV,1,DIV,0,A,0,IMG\",\"selector\":\"div.images-contain > div.adaptive_height > a.slide-image > img\",\"boundingRect\":{\"top\":222,\"bottom\":733,\"left\":0,\"right\":1335,\"width\":1335,\"height\":511},\"snippet\":\"<img srcset=\\\"//homespectations.pk/cdn/shop/files/hs-hero-desktop.jpg?v=1792610945&amp;width…\\\" sizes=\\\"100vw\\\" src=\\\"https://homespectations.pk/cdn/shop/files/hs-hero-desktop.jpg?v=1792610945…\\\" alt=\\\"Living room with a corner sofa and wooden coffee table\\\" width=\\\"1880\\\" height=\\\"720\\\">\",\"nodeLabel"
+ ]
+}
