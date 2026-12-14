@@ -1,0 +1,59 @@
+name: Speed + crawler check
+on:
+  push:
+    branches: [claude/project-thread-s7rvu2]
+    paths: [speedcheck/request.txt]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Crawler check (facebookexternalhit, facebookcatalog, normal browser)
+        run: |
+          stamp=$(date -u +%Y%m%d-%H%M); echo "STAMP=$stamp" >> $GITHUB_ENV
+          dir=speedcheck/results/$stamp; mkdir -p $dir
+          out=$dir/crawler.txt
+          FB="facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)"
+          CAT="facebookcatalog/1.0"
+          BR="Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36"
+          while read -r name url; do
+            case "$name" in ""|\#*) continue;; esac
+            for ua in "$FB" "$CAT" "$BR"; do
+              curl -s -o /tmp/b -D /tmp/h -A "$ua" -w "$name|${ua:0:22}|%{http_code}|ttfb=%{time_starttransfer}s|total=%{time_total}s|%{size_download}B|redirects=%{num_redirects}|final=%{url_effective}\n" -L "$url" >> $out
+              grep -iE '^(retry-after|server-timing|cf-|x-shopify)' /tmp/h | head -5 | sed 's/^/    /' >> $out
+              grep -oE '<meta property="og:(image|title|url)" content="[^"]{0,160}' /tmp/b | head -3 | sed 's/^/    /' >> $out
+            done
+          done < speedcheck/request.txt
+          echo "== burst: 40 product URLs as facebookexternalhit, 4 in parallel ==" >> $out
+          curl -s -A "$BR" "https://homespectations.pk/products.json?limit=40" | python3 -c "import json,sys;[print(p['handle']) for p in json.load(sys.stdin)['products']]" > /tmp/handles || true
+          cat /tmp/handles | xargs -P4 -I{} curl -s -o /dev/null -A "$FB" -w "%{http_code}\n" "https://homespectations.pk/products/{}" | sort | uniq -c >> $out
+          cat $out
+      - name: Lighthouse mobile (5 runs) + desktop (3 runs)
+        run: |
+          dir=speedcheck/results/$STAMP
+          while read -r name url; do
+            case "$name" in ""|\#*) continue;; esac
+            for i in 1 2 3 4 5; do
+              npx -y lighthouse@12.8.2 "$url" --only-categories=performance --output=json --output-path=$dir/m-$name-$i.json --chrome-flags="--headless=new --no-sandbox" --quiet || true
+            done
+            node lighthouse/median.js $dir m-$name 5
+            node lighthouse/summarize.js $dir/m-$name.json > $dir/m-$name-summary.json
+            for i in 1 2 3; do
+              npx -y lighthouse@12.8.2 "$url" --preset=desktop --only-categories=performance --output=json --output-path=$dir/d-$name-$i.json --chrome-flags="--headless=new --no-sandbox" --quiet || true
+            done
+            node lighthouse/median.js $dir d-$name 3
+            node lighthouse/summarize.js $dir/d-$name.json > $dir/d-$name-summary.json
+            rm -f $dir/m-$name.json $dir/d-$name.json
+          done < speedcheck/request.txt
+          cat $dir/runs.csv
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add speedcheck/results
+          git commit -m "Speed check results" || exit 0
+          git pull --rebase && git push
