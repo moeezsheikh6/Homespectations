@@ -1,0 +1,26 @@
+name: Fetch review ad images
+on:
+  push:
+    branches: [claude/project-thread-w9jvd3]
+    paths: [ads-reviews/urls.txt]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          mkdir -p ads-reviews/src
+          while read -r name url w; do
+            [ -z "$name" ] && continue
+            curl -sSfL "$url" -o "ads-reviews/src/$name" || echo "failed $name"
+          done < ads-reviews/urls.txt
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add ads-reviews/src
+          git commit -m "Cache review ad photos" || exit 0
+          git push
